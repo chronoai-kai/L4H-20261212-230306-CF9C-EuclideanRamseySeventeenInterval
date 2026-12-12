@@ -9,5 +9,34 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-230306-CF9C-EuclideanRamseySeventeenInterval",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Three specified rational gaps have the stated exact values and certify a gap of at most nine throughout $[7/16,179/400]$ for the period thirty-seven.",
+          "title": "Exact gap bounds for the seventeen-term proof",
+          "value": "Exact gap bounds for the seventeen-term proof."
+        },
+        "zh": {
+          "statement": "三个指定有理系数取得所列的精确间隙值，并验证周期为三十七时，区间 $[7/16,179/400]$ 内的间隙至多为九。",
+          "title": "十七项证明中的精确间隙界",
+          "value": "十七项证明中的精确间隙界。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Hei Chun Leung",
+          "Chi Hoi Yip"
+        ],
+        "locator": "Section 3.1, equations 15 and 16, page 6",
+        "path": "README.md",
+        "prior_credit": "The cited paper proves this statement using the methods at the given locator.",
+        "revision": "79b715d4faae8246766dd5caa9bb36dde2951ca7",
+        "sha256": "4e0a1745e314e43b413d5d23f1fc68d796d8a6e1e9a6ee63ab8fbca8280b77b0"
+      },
+      "state": "preparing",
+      "target_digest": "2f78fa5d93d8a9b99bdc5acd978c679bb2ba81bd35c6c587a375299fa07dcd04"
+    }
+  }
 }
