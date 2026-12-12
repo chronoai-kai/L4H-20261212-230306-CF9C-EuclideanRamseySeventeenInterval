@@ -24,6 +24,30 @@
           "value": "十七项证明中的精确间隙界。"
         }
       },
+      "review": {
+        "boundary_cases": "Check positive dimensions and lengths and the endpoints included by each exact source definition.",
+        "correspondence": {
+          "conclusion": "Three specified rational gaps have the stated exact values and certify a gap of at most nine throughout $[7/16,179/400]$ for the period thirty-seven.",
+          "correspondence": "The frozen target is the closed declaration ramseySeventeenInterval.",
+          "definitions": "Progressions are indexed by their finite length. Squared spacings and circular gaps are those in the cited section.",
+          "hypotheses": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+          "reviewer": "site-review-qzteS-PTB9QHOe2k82MmHe7wNasrMjJ4Xk0iUJk_mVc",
+          "scope": "Section 3.1, equations 15 and 16, page 6",
+          "source_statement": "Use the coloring ( 5 ) with $p=37$ and $s=9$. By Lemma 2.2, the coloring contains no red three-term progression with squared spacing $R\\in[9,19/2]\\pmod{37/2}$. We first show that it contains no blue $17$ -term progression with squared spacing $U\\in J\\pmod{37/2}$, where $J=\\left[\\frac{7}{16},\\frac{179}{400}\\right].$ Indeed, exact evaluation by Lemma 2.4 gives (16) $\\displaystyle G_{37,17}\\left(\\frac{11}{25}\\right)$ $\\displaystyle=\\frac{221}{25},$ $\\displaystyle G_{37,17}\\left(\\frac{111}{250}\\right)$ $\\displaystyle=\\frac{222}{25},$ $\\displaystyle G_{37,17}\\left(\\frac{67}{150}\\right)$ $\\displaystyle=\\frac{134}{15}.$ Since the Lipschitz constant in Lemma 2.3 is $64$ when $M=17$, we have $G_{37,17}(U)\\leq 9$ whenever at least one of the following holds: $\\left|U-\\frac{11}{25}\\right|\\leq\\frac{1}{400},\\qquad\\left|U-\\frac{111}{250}\\right|\\leq\\frac{3}{1600},\\qquad\\left|U-\\frac{67}{150}\\right|\\leq\\frac{1}{960}.$ The corresponding intervals overlap consecutively, and their union contains $J$. This proves the claim by Lemma 2.2 and ( 9 )."
+        },
+        "dependencies": "The admitted Mathlib real, finite-set and Euclidean-space definitions.",
+        "domains": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+        "evidence": {
+          "audit_sha256": "d02ec7bc1f704a7a8b0f8f93b990a3e3867e75f7790a10513b682b4a47987f16",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f365e0d279faaeed99120781c48e1e49ab7041bc21706cd5afc07bd62a1d3150"
+        },
+        "nonvacuity": "The paper specifies nonempty input ranges for the displayed proposition.",
+        "preparer": "site-publication-79b715d4faae8246766dd5caa9bb36dde2951ca7",
+        "reviewer": "site-review-qzteS-PTB9QHOe2k82MmHe7wNasrMjJ4Xk0iUJk_mVc",
+        "source_sha256": "4e0a1745e314e43b413d5d23f1fc68d796d8a6e1e9a6ee63ab8fbca8280b77b0",
+        "target_digest": "2f78fa5d93d8a9b99bdc5acd978c679bb2ba81bd35c6c587a375299fa07dcd04"
+      },
       "source": {
         "authors": [
           "Hei Chun Leung",
@@ -35,7 +59,7 @@
         "revision": "79b715d4faae8246766dd5caa9bb36dde2951ca7",
         "sha256": "4e0a1745e314e43b413d5d23f1fc68d796d8a6e1e9a6ee63ab8fbca8280b77b0"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "2f78fa5d93d8a9b99bdc5acd978c679bb2ba81bd35c6c587a375299fa07dcd04"
     }
   }
