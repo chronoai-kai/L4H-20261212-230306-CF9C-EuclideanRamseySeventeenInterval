@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The left endpoint is the first sample minus one four-hundredth. The right endpoint lies within one nine-hundred-sixtieth of the last sample.",
+      "clause": "source-claim",
+      "conclusion": "The evaluations give two hundred twenty-one over twenty-five, two hundred twenty-two over twenty-five, and one hundred thirty-four over fifteen. The maximum is at most nine throughout the interval.",
+      "definitions": "The circumference is thirty-seven and the index set has seventeen terms. The gap value is maximized over real linear coefficients.",
+      "dependencies": "The proof combines exact rational evaluations at collision slopes and the Lipschitz factor sixty-four with closed interval inclusions.",
+      "hypotheses": "The three point values require no spacing premises. The uniform inequality assumes membership in the printed closed interval.",
+      "nonvacuity": "Eleven over twenty-five lies in the interval, and the computed gap there is below nine by four twenty-fifths.",
+      "quantifiers": "The three evaluation inputs are fixed. The gap bound quantifies every real coefficient in the closed interval.",
+      "scope_and_credit": "Leung and Yip provide equations 15 and 16. This target isolates the gap estimates used by their seventeen-term argument.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "f365e0d279faaeed99120781c48e1e49ab7041bc21706cd5afc07bd62a1d3150",
+  "repository": "lean4human/L4H-20261212-230306-CF9C-EuclideanRamseySeventeenInterval",
+  "reviewer_operation": "site-review-qzteS-PTB9QHOe2k82MmHe7wNasrMjJ4Xk0iUJk_mVc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Page 6 equations 15 and 16 give the three rational evaluations and the closed blue interval. Independent exact collision evaluation gave the same three gap fractions. Their certified smaller intervals overlap and cover the full claimed interval.",
+  "source_digest": "4e0a1745e314e43b413d5d23f1fc68d796d8a6e1e9a6ee63ab8fbca8280b77b0",
+  "target_id": "proposition"
+}
