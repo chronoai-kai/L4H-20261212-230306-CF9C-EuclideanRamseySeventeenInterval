@@ -1,0 +1,76 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Use the coloring ( 5 ) with $p=37$ and $s=9$. By Lemma 2.2, the coloring contains no red three-term progression with squared spacing $R\\in[9,19/2]\\pmod{37/2}$. We first show that it contains no blue $17$ -term progression with squared spacing $U\\in J\\pmod{37/2}$, where $J=\\left[\\frac{7}{16},\\frac{179}{400}\\right].$ Indeed, exact evaluation by Lemma 2.4 gives (16) $\\displaystyle G_{37,17}\\left(\\frac{11}{25}\\right)$ $\\displaystyle=\\frac{221}{25},$ $\\displaystyle G_{37,17}\\left(\\frac{111}{250}\\right)$ $\\displaystyle=\\frac{222}{25},$ $\\displaystyle G_{37,17}\\left(\\frac{67}{150}\\right)$ $\\displaystyle=\\frac{134}{15}.$ Since the Lipschitz constant in Lemma 2.3 is $64$ when $M=17$, we have $G_{37,17}(U)\\leq 9$ whenever at least one of the following holds: $\\left|U-\\frac{11}{25}\\right|\\leq\\frac{1}{400},\\qquad\\left|U-\\frac{111}{250}\\right|\\leq\\frac{3}{1600},\\qquad\\left|U-\\frac{67}{150}\\right|\\leq\\frac{1}{960}.$ The corresponding intervals overlap consecutively, and their union contains $J$. This proves the claim by Lemma 2.2 and ( 9 ).",
+      "id": "source-claim",
+      "lean_fragment": "def ramseySeventeenInterval : Prop :=\n  (ramseyMaxGap 37 17 (11/25) = 221/25 ∧ ramseyMaxGap 37 17 (111/250) = 222/25 ∧\n    ramseyMaxGap 37 17 (67/150) = 134/15) ∧\n  ∀ u ∈ Set.Icc ((7 : ℝ)/16) (179/400), ramseyMaxGap 37 17 u ≤ 9",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-79b715d4faae8246766dd5caa9bb36dde2951ca7",
+  "reading": {
+    "en": {
+      "contribution": "The proposition freezes the stated conclusion and its applicable range.",
+      "credit": "The cited paper proves this statement using the methods at the given locator.",
+      "motivation": "Exact gap bounds for the seventeen-term proof.",
+      "statement": "Three specified rational gaps have the stated exact values and certify a gap of at most nine throughout $[7/16,179/400]$ for the period thirty-seven.",
+      "title": "Exact gap bounds for the seventeen-term proof"
+    },
+    "zh": {
+      "contribution": "固定原文结论及其适用范围。",
+      "credit": "原论文在所列位置给出陈述与证明。",
+      "motivation": "十七项证明中的精确间隙界。",
+      "statement": "三个指定有理系数取得所列的精确间隙值，并验证周期为三十七时，区间 $[7/16,179/400]$ 内的间隙至多为九。",
+      "title": "十七项证明中的精确间隙界"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-230306-CF9C-EuclideanRamseySeventeenInterval",
+  "review_scope": {
+    "boundary_cases": "Check positive dimensions and lengths and the endpoints included by each exact source definition.",
+    "correspondence": {
+      "conclusion": "Three specified rational gaps have the stated exact values and certify a gap of at most nine throughout $[7/16,179/400]$ for the period thirty-seven.",
+      "correspondence": "The frozen target is the closed declaration ramseySeventeenInterval.",
+      "definitions": "Progressions are indexed by their finite length. Squared spacings and circular gaps are those in the cited section.",
+      "hypotheses": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+      "reviewer": "site-review-qzteS-PTB9QHOe2k82MmHe7wNasrMjJ4Xk0iUJk_mVc",
+      "scope": "Section 3.1, equations 15 and 16, page 6",
+      "source_statement": "Use the coloring ( 5 ) with $p=37$ and $s=9$. By Lemma 2.2, the coloring contains no red three-term progression with squared spacing $R\\in[9,19/2]\\pmod{37/2}$. We first show that it contains no blue $17$ -term progression with squared spacing $U\\in J\\pmod{37/2}$, where $J=\\left[\\frac{7}{16},\\frac{179}{400}\\right].$ Indeed, exact evaluation by Lemma 2.4 gives (16) $\\displaystyle G_{37,17}\\left(\\frac{11}{25}\\right)$ $\\displaystyle=\\frac{221}{25},$ $\\displaystyle G_{37,17}\\left(\\frac{111}{250}\\right)$ $\\displaystyle=\\frac{222}{25},$ $\\displaystyle G_{37,17}\\left(\\frac{67}{150}\\right)$ $\\displaystyle=\\frac{134}{15}.$ Since the Lipschitz constant in Lemma 2.3 is $64$ when $M=17$, we have $G_{37,17}(U)\\leq 9$ whenever at least one of the following holds: $\\left|U-\\frac{11}{25}\\right|\\leq\\frac{1}{400},\\qquad\\left|U-\\frac{111}{250}\\right|\\leq\\frac{3}{1600},\\qquad\\left|U-\\frac{67}{150}\\right|\\leq\\frac{1}{960}.$ The corresponding intervals overlap consecutively, and their union contains $J$. This proves the claim by Lemma 2.2 and ( 9 )."
+    },
+    "dependencies": "The admitted Mathlib real, finite-set and Euclidean-space definitions.",
+    "domains": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+    "nonvacuity": "The paper specifies nonempty input ranges for the displayed proposition.",
+    "preparer": "site-publication-79b715d4faae8246766dd5caa9bb36dde2951ca7",
+    "reviewer": "site-review-qzteS-PTB9QHOe2k82MmHe7wNasrMjJ4Xk0iUJk_mVc",
+    "source_sha256": "4e0a1745e314e43b413d5d23f1fc68d796d8a6e1e9a6ee63ab8fbca8280b77b0",
+    "target_digest": "2f78fa5d93d8a9b99bdc5acd978c679bb2ba81bd35c6c587a375299fa07dcd04"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Hei Chun Leung",
+      "Chi Hoi Yip"
+    ],
+    "locator": "Section 3.1, equations 15 and 16, page 6",
+    "path": "README.md",
+    "prior_credit": "The cited paper proves this statement using the methods at the given locator.",
+    "revision": "79b715d4faae8246766dd5caa9bb36dde2951ca7",
+    "sha256": "4e0a1745e314e43b413d5d23f1fc68d796d8a6e1e9a6ee63ab8fbca8280b77b0"
+  },
+  "source_digest": "4e0a1745e314e43b413d5d23f1fc68d796d8a6e1e9a6ee63ab8fbca8280b77b0",
+  "sources": {
+    "README.md": {
+      "sha256": "4e0a1745e314e43b413d5d23f1fc68d796d8a6e1e9a6ee63ab8fbca8280b77b0"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nnoncomputable def ramseyResidue (p x : ℝ) : ℝ := x - (⌊x/p⌋ : ℝ) * p\n\nnoncomputable def ramseyCircleGap (p : ℝ) (m : ℕ) (u β : ℝ) : ℝ := by\n  classical\n  let xs := ((Finset.range m).image fun k =>\n    ramseyResidue p (-u*(k : ℝ)^2-β*k)).sort (· ≤ ·)\n  let adjacent := (xs.zip xs.tail).map (fun pair => pair.2-pair.1)\n  exact (adjacent ++ [p + xs.headD 0 - xs.getLastD 0]).foldl max 0\n\nnoncomputable def ramseyMaxGap (p : ℝ) (m : ℕ) (u : ℝ) : ℝ :=\n  sSup (Set.range fun β : ℝ => ramseyCircleGap p m u β)\n\ndef ramseySeventeenInterval : Prop :=\n  (ramseyMaxGap 37 17 (11/25) = 221/25 ∧ ramseyMaxGap 37 17 (111/250) = 222/25 ∧\n    ramseyMaxGap 37 17 (67/150) = 134/15) ∧\n  ∀ u ∈ Set.Icc ((7 : ℝ)/16) (179/400), ramseyMaxGap 37 17 u ≤ 9\n\ndef wishpool_target_prop : Prop :=\n  ramseySeventeenInterval\n",
+    "state": "preparing",
+    "target_digest": "2f78fa5d93d8a9b99bdc5acd978c679bb2ba81bd35c6c587a375299fa07dcd04"
+  },
+  "target_id": "proposition"
+}
